@@ -87,6 +87,9 @@ public double area(double a, double b, double c) {
 	}
 	return result;
 }
+public double perimetre(double a, double b, double c) {
+	return a + b + c;
+}
 public double round(double num, byte dec) {
 	return Math.round(num * Math.pow(10, dec)) / Math.pow(10, dec);
 	}
